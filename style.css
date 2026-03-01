@@ -1,0 +1,174 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+}
+
+/* ================= NAVBAR ================= */
+
+.navbar {
+    position: sticky;
+    top: 0;
+    background: #ffb400;
+    color: black;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 40px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: black;
+    font-weight: 600;
+}
+.nav-links a:hover {
+    opacity: 0.7;
+}
+
+/* ================= INTRO SECTION ================= */
+
+.intro {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 80px 60px;
+}
+
+.intro-text {
+    width: 50%;
+}
+
+.intro-text h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.intro-text p {
+    font-size: 16px;
+    margin-bottom: 30px;
+    line-height: 1.6;
+}
+
+.intro-text button {
+    padding: 12px 30px;
+    background: #ffb400;
+    color: black;
+    border-radius: 20px;
+    border: none;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.intro-image img {
+    max-width: 100%;
+}
+
+.intro-text button:hover {
+    background: #333;
+}
+
+/* ================= CONTACT SECTION ================= */
+
+.contact {
+    padding: 80px 60px;
+}
+
+.contact h2 {
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    max-width: 500px;
+}
+
+form input {
+    padding: 12px 20px;
+    border: 2px solid #ffb400;
+    font-family: 'Montserrat', sans-serif;
+    border-radius: 25px;
+    height: 45px;
+    padding-left: 15px;
+    background: transparent;
+    color: white;
+}
+form input::placeholder {
+    color: #aaa;
+}
+
+form input:focus {
+    outline: none; /* removes blue border */
+    border: 2px solid black;
+}
+
+form button {
+    background: #ffb400;
+    color: black;
+    border: none;
+    padding: 12px;
+    border-radius: 25px;
+    font-weight: 600;
+}
+
+/* ================= TABLE SECTION ================= */
+
+.table-section {
+    padding: 80px 60px;
+    font-weight: 600;
+}
+
+.table-section h2 {
+    margin-bottom: 30px;
+    font-size: 32px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    color: white;
+}
+
+table th,
+table td {
+    border: 1px solid #ffb400;
+    padding: 15px;
+}
+
+tfoot {
+    background: #ffb400;
+    color: black;
+    font-weight: 600;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: #000;
+    color: #fff;
+}
+
+section {
+    padding: 80px 60px;
+}
+
+html {
+    scroll-behavior: smooth;
+}
